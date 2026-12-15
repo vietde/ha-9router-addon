@@ -1,3 +1,5 @@
+## 0.6.2
+- Update to latest version
 ## 0.5.95-2
 - Fix: launcher uses node instead of busybox httpd (applet missing)
 
